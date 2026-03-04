@@ -41,28 +41,6 @@
       }
     },
     {
-      "id": "toast_fried_egg",
-      "name": "吐司 + 煎蛋 + 牛奶",
-      "meal_types": [
-        "breakfast"
-      ],
-      "cook_time_min": 8,
-      "servings": 1,
-      "cost_usd": 1.5,
-      "ingredients": [
-        "toast",
-        "egg",
-        "milk",
-        "oil"
-      ],
-      "nutrition": {
-        "calories": 430,
-        "protein": 22,
-        "fat": 16,
-        "carbs": 50
-      }
-    },
-    {
       "id": "steamed_egg",
       "name": "蒸蛋羹 + 牛奶",
       "meal_types": [
@@ -80,27 +58,6 @@
         "protein": 18,
         "fat": 13,
         "carbs": 17
-      }
-    },
-    {
-      "id": "toast_peanut_butter",
-      "name": "吐司 + 花生酱 + 牛奶",
-      "meal_types": [
-        "breakfast"
-      ],
-      "cook_time_min": 5,
-      "servings": 1,
-      "cost_usd": 1.3,
-      "ingredients": [
-        "toast",
-        "peanut_butter",
-        "milk"
-      ],
-      "nutrition": {
-        "calories": 480,
-        "protein": 18,
-        "fat": 20,
-        "carbs": 56
       }
     },
     {
@@ -122,6 +79,73 @@
         "protein": 19,
         "fat": 10,
         "carbs": 48
+      }
+    },
+    {
+      "id": "congee_pork_egg",
+      "name": "皮蛋瘦肉粥",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 2.0,
+      "ingredients": [
+        "rice",
+        "pork_loin",
+        "century_egg",
+        "ginger",
+        "scallion",
+        "salt"
+      ],
+      "nutrition": {
+        "calories": 400,
+        "protein": 24,
+        "fat": 10,
+        "carbs": 58
+      }
+    },
+    {
+      "id": "millet_egg",
+      "name": "小米粥 + 溏心蛋",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 1.3,
+      "ingredients": [
+        "millet",
+        "egg",
+        "soy_sauce"
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": 17,
+        "fat": 9,
+        "carbs": 52
+      }
+    },
+    {
+      "id": "soy_milk_tea_egg",
+      "name": "豆浆 + 茶叶蛋",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 5,
+      "servings": 1,
+      "cost_usd": 1.5,
+      "ingredients": [
+        "soy_milk",
+        "egg",
+        "soy_sauce",
+        "sugar"
+      ],
+      "nutrition": {
+        "calories": 290,
+        "protein": 20,
+        "fat": 8,
+        "carbs": 38
       }
     },
     {
@@ -449,27 +473,6 @@
       }
     },
     {
-      "id": "protein_shake_toast",
-      "name": "蛋白粉 + 牛奶 + 吐司",
-      "meal_types": [
-        "breakfast"
-      ],
-      "cook_time_min": 3,
-      "servings": 1,
-      "cost_usd": 2.5,
-      "ingredients": [
-        "protein_powder",
-        "milk",
-        "toast"
-      ],
-      "nutrition": {
-        "calories": 450,
-        "protein": 35,
-        "fat": 8,
-        "carbs": 52
-      }
-    },
-    {
       "id": "protein_shake",
       "name": "蛋白粉 + 牛奶",
       "meal_types": [
@@ -542,26 +545,6 @@
         "protein": 6,
         "fat": 16,
         "carbs": 32
-      }
-    },
-    {
-      "id": "milk_toast_pb",
-      "name": "牛奶 + 花生酱吐司",
-      "meal_types": [
-        "snack"
-      ],
-      "cook_time_min": 3,
-      "cost_usd": 1.5,
-      "ingredients": [
-        "milk",
-        "toast",
-        "peanut_butter"
-      ],
-      "nutrition": {
-        "calories": 380,
-        "protein": 16,
-        "fat": 16,
-        "carbs": 44
       }
     },
     {

@@ -40,9 +40,10 @@ MAX_EGG_MEALS_PER_DAY = 2
 MAX_STEAK_PER_WEEK = 3
 
 EGG_RECIPES = {
-    "boiled_egg_milk", "toast_fried_egg", "steamed_egg",
-    "marinated_egg_oatmeal", "tomato_egg_rice", "egg_fried_rice",
-    "egg_fried_rice_veggie", "tomato_egg_noodle", "leftover_poached_egg",
+    "boiled_egg_milk", "steamed_egg", "marinated_egg_oatmeal",
+    "congee_pork_egg", "millet_egg", "soy_milk_tea_egg",
+    "tomato_egg_rice", "egg_fried_rice", "egg_fried_rice_veggie",
+    "tomato_egg_noodle", "leftover_poached_egg",
     "tomato_egg_soup_spinach_rice", "tomato_egg_stir_greens_rice",
     "shrimp_egg_rice", "tofu_egg_soup_greens_rice",
 }
