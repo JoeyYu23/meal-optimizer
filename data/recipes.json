@@ -1,0 +1,640 @@
+{
+  "recipes": [
+    {
+      "id": "oatmeal_milk",
+      "name": "牛奶燕麦",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 5,
+      "servings": 1,
+      "cost_usd": 1.2,
+      "ingredients": [
+        "oats",
+        "milk"
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": 15,
+        "fat": 9,
+        "carbs": 58
+      }
+    },
+    {
+      "id": "boiled_egg_milk",
+      "name": "水煮蛋 + 牛奶",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 8,
+      "servings": 1,
+      "cost_usd": 0.9,
+      "ingredients": [
+        "egg",
+        "milk"
+      ],
+      "nutrition": {
+        "calories": 290,
+        "protein": 20,
+        "fat": 14,
+        "carbs": 18
+      }
+    },
+    {
+      "id": "toast_fried_egg",
+      "name": "吐司 + 煎蛋 + 牛奶",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 8,
+      "servings": 1,
+      "cost_usd": 1.5,
+      "ingredients": [
+        "toast",
+        "egg",
+        "milk",
+        "oil"
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": 22,
+        "fat": 16,
+        "carbs": 50
+      }
+    },
+    {
+      "id": "steamed_egg",
+      "name": "蒸蛋羹 + 牛奶",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 12,
+      "servings": 1,
+      "cost_usd": 0.8,
+      "ingredients": [
+        "egg",
+        "milk"
+      ],
+      "nutrition": {
+        "calories": 270,
+        "protein": 18,
+        "fat": 13,
+        "carbs": 17
+      }
+    },
+    {
+      "id": "toast_peanut_butter",
+      "name": "吐司 + 花生酱 + 牛奶",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 5,
+      "servings": 1,
+      "cost_usd": 1.3,
+      "ingredients": [
+        "toast",
+        "peanut_butter",
+        "milk"
+      ],
+      "nutrition": {
+        "calories": 480,
+        "protein": 18,
+        "fat": 20,
+        "carbs": 56
+      }
+    },
+    {
+      "id": "marinated_egg_oatmeal",
+      "name": "燕麦粥 + 卤蛋",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 8,
+      "servings": 1,
+      "cost_usd": 1.1,
+      "ingredients": [
+        "oats",
+        "egg",
+        "soy_sauce"
+      ],
+      "nutrition": {
+        "calories": 360,
+        "protein": 19,
+        "fat": 10,
+        "carbs": 48
+      }
+    },
+    {
+      "id": "tomato_egg_rice",
+      "name": "西红柿炒蛋 + 米饭",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 2.2,
+      "ingredients": [
+        "tomato",
+        "egg",
+        "rice",
+        "oil",
+        "salt",
+        "sugar"
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": 22,
+        "fat": 14,
+        "carbs": 78
+      }
+    },
+    {
+      "id": "egg_fried_rice",
+      "name": "蛋炒饭",
+      "meal_types": [
+        "lunch"
+      ],
+      "cook_time_min": 8,
+      "servings": 1,
+      "cost_usd": 1.5,
+      "ingredients": [
+        "egg",
+        "rice",
+        "oil",
+        "salt",
+        "scallion"
+      ],
+      "nutrition": {
+        "calories": 490,
+        "protein": 18,
+        "fat": 15,
+        "carbs": 70
+      }
+    },
+    {
+      "id": "egg_fried_rice_veggie",
+      "name": "蔬菜蛋炒饭",
+      "meal_types": [
+        "lunch"
+      ],
+      "cook_time_min": 12,
+      "servings": 1,
+      "cost_usd": 1.8,
+      "ingredients": [
+        "egg",
+        "rice",
+        "cucumber",
+        "oil",
+        "salt"
+      ],
+      "nutrition": {
+        "calories": 510,
+        "protein": 20,
+        "fat": 15,
+        "carbs": 72
+      }
+    },
+    {
+      "id": "tomato_egg_noodle",
+      "name": "西红柿鸡蛋面",
+      "meal_types": [
+        "lunch"
+      ],
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 2.0,
+      "ingredients": [
+        "tomato",
+        "egg",
+        "noodle",
+        "oil",
+        "salt"
+      ],
+      "nutrition": {
+        "calories": 530,
+        "protein": 22,
+        "fat": 13,
+        "carbs": 82
+      }
+    },
+    {
+      "id": "leftover_poached_egg",
+      "name": "昨晚剩菜 + 荷包蛋",
+      "meal_types": [
+        "lunch"
+      ],
+      "cook_time_min": 8,
+      "servings": 1,
+      "cost_usd": 0.5,
+      "ingredients": [
+        "egg",
+        "leftover"
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": 20,
+        "fat": 14,
+        "carbs": 58
+      }
+    },
+    {
+      "id": "cucumber_smash",
+      "name": "拍黄瓜（配菜）",
+      "meal_types": [
+        "side"
+      ],
+      "cook_time_min": 5,
+      "servings": 1,
+      "cost_usd": 0.6,
+      "ingredients": [
+        "cucumber",
+        "soy_sauce",
+        "sesame_oil",
+        "garlic"
+      ],
+      "nutrition": {
+        "calories": 45,
+        "protein": 1,
+        "fat": 3,
+        "carbs": 5
+      }
+    },
+    {
+      "id": "steak_broccoli_rice",
+      "name": "煎牛排 + 蒜蓉西兰花 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 8.0,
+      "ingredients": [
+        "beef_steak",
+        "broccoli",
+        "rice",
+        "butter",
+        "garlic",
+        "black_pepper"
+      ],
+      "nutrition": {
+        "calories": 720,
+        "protein": 52,
+        "fat": 28,
+        "carbs": 62
+      }
+    },
+    {
+      "id": "steak_cabbage_rice",
+      "name": "煎牛排 + 炒娃娃菜 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 7.5,
+      "ingredients": [
+        "beef_steak",
+        "cabbage",
+        "rice",
+        "butter",
+        "garlic"
+      ],
+      "nutrition": {
+        "calories": 700,
+        "protein": 50,
+        "fat": 27,
+        "carbs": 65
+      }
+    },
+    {
+      "id": "steak_lettuce_rice",
+      "name": "煎牛排 + 蒜蓉生菜 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 22,
+      "servings": 1,
+      "cost_usd": 7.0,
+      "ingredients": [
+        "beef_steak",
+        "lettuce",
+        "rice",
+        "butter",
+        "garlic"
+      ],
+      "nutrition": {
+        "calories": 680,
+        "protein": 50,
+        "fat": 26,
+        "carbs": 62
+      }
+    },
+    {
+      "id": "tomato_egg_soup_spinach_rice",
+      "name": "番茄蛋花汤 + 清炒菠菜 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 3.0,
+      "ingredients": [
+        "tomato",
+        "egg",
+        "spinach",
+        "rice",
+        "oil",
+        "salt"
+      ],
+      "nutrition": {
+        "calories": 540,
+        "protein": 25,
+        "fat": 16,
+        "carbs": 75
+      }
+    },
+    {
+      "id": "tomato_egg_stir_greens_rice",
+      "name": "番茄炒蛋 + 炒生菜 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 18,
+      "servings": 1,
+      "cost_usd": 2.8,
+      "ingredients": [
+        "tomato",
+        "egg",
+        "lettuce",
+        "rice",
+        "oil"
+      ],
+      "nutrition": {
+        "calories": 530,
+        "protein": 24,
+        "fat": 15,
+        "carbs": 74
+      }
+    },
+    {
+      "id": "shrimp_egg_rice",
+      "name": "虾仁炒蛋 + 米饭",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 5.0,
+      "ingredients": [
+        "shrimp",
+        "egg",
+        "rice",
+        "oil",
+        "ginger"
+      ],
+      "nutrition": {
+        "calories": 560,
+        "protein": 38,
+        "fat": 16,
+        "carbs": 68
+      }
+    },
+    {
+      "id": "shrimp_broccoli_rice",
+      "name": "虾仁炒西兰花 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 5.5,
+      "ingredients": [
+        "shrimp",
+        "broccoli",
+        "rice",
+        "oil",
+        "garlic",
+        "oyster_sauce"
+      ],
+      "nutrition": {
+        "calories": 550,
+        "protein": 36,
+        "fat": 14,
+        "carbs": 72
+      }
+    },
+    {
+      "id": "tofu_egg_soup_greens_rice",
+      "name": "豆腐蛋花汤 + 炒青菜 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 18,
+      "servings": 1,
+      "cost_usd": 2.5,
+      "ingredients": [
+        "tofu",
+        "egg",
+        "bok_choy",
+        "rice",
+        "oil"
+      ],
+      "nutrition": {
+        "calories": 510,
+        "protein": 28,
+        "fat": 14,
+        "carbs": 68
+      }
+    },
+    {
+      "id": "protein_shake_toast",
+      "name": "蛋白粉 + 牛奶 + 吐司",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cook_time_min": 3,
+      "servings": 1,
+      "cost_usd": 2.5,
+      "ingredients": [
+        "protein_powder",
+        "milk",
+        "toast"
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": 35,
+        "fat": 8,
+        "carbs": 52
+      }
+    },
+    {
+      "id": "protein_shake",
+      "name": "蛋白粉 + 牛奶",
+      "meal_types": [
+        "snack"
+      ],
+      "cook_time_min": 2,
+      "cost_usd": 2.0,
+      "ingredients": [
+        "protein_powder",
+        "milk"
+      ],
+      "nutrition": {
+        "calories": 280,
+        "protein": 30,
+        "fat": 5,
+        "carbs": 25
+      }
+    },
+    {
+      "id": "greek_yogurt_banana",
+      "name": "希腊酸奶 + 香蕉",
+      "meal_types": [
+        "snack"
+      ],
+      "cook_time_min": 2,
+      "cost_usd": 2.5,
+      "ingredients": [
+        "greek_yogurt",
+        "banana"
+      ],
+      "nutrition": {
+        "calories": 260,
+        "protein": 14,
+        "fat": 3,
+        "carbs": 48
+      }
+    },
+    {
+      "id": "boiled_eggs_snack",
+      "name": "水煮蛋×2",
+      "meal_types": [
+        "snack"
+      ],
+      "cook_time_min": 8,
+      "cost_usd": 0.6,
+      "ingredients": [
+        "egg"
+      ],
+      "nutrition": {
+        "calories": 155,
+        "protein": 13,
+        "fat": 11,
+        "carbs": 1
+      }
+    },
+    {
+      "id": "nuts_fruit",
+      "name": "混合坚果 + 苹果",
+      "meal_types": [
+        "snack"
+      ],
+      "cook_time_min": 1,
+      "cost_usd": 2.0,
+      "ingredients": [
+        "nuts",
+        "apple"
+      ],
+      "nutrition": {
+        "calories": 280,
+        "protein": 6,
+        "fat": 16,
+        "carbs": 32
+      }
+    },
+    {
+      "id": "milk_toast_pb",
+      "name": "牛奶 + 花生酱吐司",
+      "meal_types": [
+        "snack"
+      ],
+      "cook_time_min": 3,
+      "cost_usd": 1.5,
+      "ingredients": [
+        "milk",
+        "toast",
+        "peanut_butter"
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": 16,
+        "fat": 16,
+        "carbs": 44
+      }
+    },
+    {
+      "id": "chicken_thigh_rice",
+      "name": "红烧鸡腿 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 3.5,
+      "ingredients": [
+        "chicken_thigh",
+        "rice",
+        "soy_sauce",
+        "garlic",
+        "ginger",
+        "oil"
+      ],
+      "nutrition": {
+        "calories": 680,
+        "protein": 38,
+        "fat": 22,
+        "carbs": 68
+      }
+    },
+    {
+      "id": "pork_spinach_rice",
+      "name": "里脊肉炒菠菜 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 18,
+      "servings": 1,
+      "cost_usd": 3.0,
+      "ingredients": [
+        "pork_loin",
+        "spinach",
+        "rice",
+        "oil",
+        "garlic",
+        "soy_sauce"
+      ],
+      "nutrition": {
+        "calories": 570,
+        "protein": 35,
+        "fat": 18,
+        "carbs": 70
+      }
+    },
+    {
+      "id": "chicken_breast_broccoli_rice",
+      "name": "鸡胸肉炒西兰花 + 米饭",
+      "meal_types": [
+        "dinner"
+      ],
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 3.5,
+      "ingredients": [
+        "chicken_breast",
+        "broccoli",
+        "rice",
+        "oil",
+        "garlic",
+        "oyster_sauce"
+      ],
+      "nutrition": {
+        "calories": 560,
+        "protein": 42,
+        "fat": 12,
+        "carbs": 68
+      }
+    }
+  ]
+}
