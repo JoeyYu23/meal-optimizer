@@ -116,7 +116,7 @@ def print_plan(meal_plan: MealPlan) -> None:
         "salt": ("盐", "按需 (已有则跳过)"),
         "sugar": ("糖", "按需 (已有则跳过)"),
         "sesame_oil": ("香油", "1瓶"),
-        "chicken_thigh": ("鸡腿", "3个"),
+        "chicken_thigh": ("鸡腿", "4个"),
         "pork_loin": ("猪里脊", "500g"),
         "chicken_breast": ("鸡胸肉", "500g"),
         "greek_yogurt": ("希腊酸奶", "2盒"),

@@ -263,6 +263,80 @@
       }
     },
     {
+      "id": "pork_cabbage_rice",
+      "name": "猪肉炒白菜 + 米饭",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 2.8,
+      "ingredients": [
+        "pork_loin",
+        "cabbage",
+        "rice",
+        "oil",
+        "garlic",
+        "soy_sauce"
+      ],
+      "nutrition": {
+        "calories": 560,
+        "protein": 32,
+        "fat": 18,
+        "carbs": 70
+      }
+    },
+    {
+      "id": "chicken_veg_noodle",
+      "name": "鸡丝蔬菜面",
+      "meal_types": [
+        "lunch"
+      ],
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 3.0,
+      "ingredients": [
+        "chicken_breast",
+        "noodle",
+        "bok_choy",
+        "oil",
+        "soy_sauce",
+        "sesame_oil"
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": 34,
+        "fat": 12,
+        "carbs": 72
+      }
+    },
+    {
+      "id": "shrimp_tofu_rice",
+      "name": "虾仁豆腐 + 米饭",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 4.5,
+      "ingredients": [
+        "shrimp",
+        "tofu",
+        "rice",
+        "oil",
+        "garlic",
+        "oyster_sauce"
+      ],
+      "nutrition": {
+        "calories": 530,
+        "protein": 36,
+        "fat": 14,
+        "carbs": 68
+      }
+    },
+    {
       "id": "cucumber_smash",
       "name": "拍黄瓜（配菜）",
       "meal_types": [
