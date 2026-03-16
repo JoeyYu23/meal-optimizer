@@ -6,6 +6,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 5,
       "servings": 1,
       "cost_usd": 1.2,
@@ -26,6 +27,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 8,
       "servings": 1,
       "cost_usd": 0.9,
@@ -46,6 +48,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 12,
       "servings": 1,
       "cost_usd": 0.8,
@@ -66,6 +69,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 8,
       "servings": 1,
       "cost_usd": 1.1,
@@ -87,6 +91,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 20,
       "servings": 1,
       "cost_usd": 2.0,
@@ -111,6 +116,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 15,
       "servings": 1,
       "cost_usd": 1.3,
@@ -132,6 +138,7 @@
       "meal_types": [
         "breakfast"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 5,
       "servings": 1,
       "cost_usd": 1.5,
@@ -155,6 +162,7 @@
         "lunch",
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 15,
       "servings": 1,
       "cost_usd": 2.2,
@@ -179,6 +187,7 @@
       "meal_types": [
         "lunch"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 8,
       "servings": 1,
       "cost_usd": 1.5,
@@ -202,6 +211,7 @@
       "meal_types": [
         "lunch"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 12,
       "servings": 1,
       "cost_usd": 1.8,
@@ -225,6 +235,7 @@
       "meal_types": [
         "lunch"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 15,
       "servings": 1,
       "cost_usd": 2.0,
@@ -248,6 +259,7 @@
       "meal_types": [
         "lunch"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 8,
       "servings": 1,
       "cost_usd": 0.5,
@@ -269,6 +281,7 @@
         "lunch",
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 20,
       "servings": 1,
       "cost_usd": 2.8,
@@ -293,6 +306,7 @@
       "meal_types": [
         "lunch"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 15,
       "servings": 1,
       "cost_usd": 3.0,
@@ -318,6 +332,7 @@
         "lunch",
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 15,
       "servings": 1,
       "cost_usd": 4.5,
@@ -342,6 +357,7 @@
       "meal_types": [
         "side"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 5,
       "servings": 1,
       "cost_usd": 0.6,
@@ -364,6 +380,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 25,
       "servings": 1,
       "cost_usd": 8.0,
@@ -388,6 +405,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 25,
       "servings": 1,
       "cost_usd": 7.5,
@@ -411,6 +429,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 22,
       "servings": 1,
       "cost_usd": 7.0,
@@ -434,6 +453,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 20,
       "servings": 1,
       "cost_usd": 3.0,
@@ -458,6 +478,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 18,
       "servings": 1,
       "cost_usd": 2.8,
@@ -482,6 +503,7 @@
         "lunch",
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 15,
       "servings": 1,
       "cost_usd": 5.0,
@@ -505,6 +527,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 20,
       "servings": 1,
       "cost_usd": 5.5,
@@ -529,6 +552,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 18,
       "servings": 1,
       "cost_usd": 2.5,
@@ -552,6 +576,7 @@
       "meal_types": [
         "snack"
       ],
+      "cuisine": "universal",
       "cook_time_min": 2,
       "cost_usd": 2.0,
       "ingredients": [
@@ -571,6 +596,7 @@
       "meal_types": [
         "snack"
       ],
+      "cuisine": "universal",
       "cook_time_min": 2,
       "cost_usd": 2.5,
       "ingredients": [
@@ -590,6 +616,7 @@
       "meal_types": [
         "snack"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 8,
       "cost_usd": 0.6,
       "ingredients": [
@@ -608,6 +635,7 @@
       "meal_types": [
         "snack"
       ],
+      "cuisine": "universal",
       "cook_time_min": 1,
       "cost_usd": 2.0,
       "ingredients": [
@@ -627,6 +655,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 20,
       "servings": 1,
       "cost_usd": 3.5,
@@ -651,6 +680,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 18,
       "servings": 1,
       "cost_usd": 3.0,
@@ -675,6 +705,7 @@
       "meal_types": [
         "dinner"
       ],
+      "cuisine": "chinese",
       "cook_time_min": 20,
       "servings": 1,
       "cost_usd": 3.5,
@@ -691,6 +722,367 @@
         "protein": 42,
         "fat": 12,
         "carbs": 68
+      }
+    },
+    {
+      "id": "scrambled_eggs_toast",
+      "name": "Scrambled Eggs + Toast",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 2.5,
+      "ingredients": [
+        "egg",
+        "bread",
+        "butter",
+        "salt",
+        "black_pepper"
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": 20,
+        "fat": 14,
+        "carbs": 38
+      }
+    },
+    {
+      "id": "avocado_toast",
+      "name": "Avocado Toast + Egg",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 10,
+      "servings": 1,
+      "cost_usd": 3.5,
+      "ingredients": [
+        "avocado",
+        "bread",
+        "egg",
+        "lemon",
+        "salt",
+        "black_pepper"
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": 18,
+        "fat": 22,
+        "carbs": 38
+      }
+    },
+    {
+      "id": "pancakes_bacon",
+      "name": "Pancakes + Bacon",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 4.0,
+      "ingredients": [
+        "flour",
+        "egg",
+        "milk",
+        "butter",
+        "bacon",
+        "maple_syrup"
+      ],
+      "nutrition": {
+        "calories": 480,
+        "protein": 22,
+        "fat": 20,
+        "carbs": 55
+      }
+    },
+    {
+      "id": "overnight_oats",
+      "name": "Overnight Oats with Berries",
+      "meal_types": [
+        "breakfast"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 5,
+      "servings": 1,
+      "cost_usd": 2.8,
+      "ingredients": [
+        "oats",
+        "milk",
+        "greek_yogurt",
+        "berries",
+        "honey"
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": 12,
+        "fat": 6,
+        "carbs": 62
+      }
+    },
+    {
+      "id": "chicken_caesar_salad",
+      "name": "Caesar Salad with Grilled Chicken",
+      "meal_types": [
+        "lunch"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 15,
+      "servings": 1,
+      "cost_usd": 5.5,
+      "ingredients": [
+        "chicken_breast",
+        "romaine_lettuce",
+        "parmesan",
+        "croutons",
+        "caesar_dressing"
+      ],
+      "nutrition": {
+        "calories": 480,
+        "protein": 38,
+        "fat": 22,
+        "carbs": 28
+      }
+    },
+    {
+      "id": "turkey_sandwich",
+      "name": "Turkey Club Sandwich",
+      "meal_types": [
+        "lunch"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 10,
+      "servings": 1,
+      "cost_usd": 4.5,
+      "ingredients": [
+        "turkey_breast",
+        "bread",
+        "lettuce",
+        "tomato",
+        "bacon",
+        "mayo"
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": 32,
+        "fat": 18,
+        "carbs": 52
+      }
+    },
+    {
+      "id": "pasta_bolognese",
+      "name": "Spaghetti Bolognese",
+      "meal_types": [
+        "lunch"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 5.0,
+      "ingredients": [
+        "spaghetti",
+        "ground_beef",
+        "tomato_sauce",
+        "onion",
+        "garlic",
+        "olive_oil",
+        "parmesan"
+      ],
+      "nutrition": {
+        "calories": 620,
+        "protein": 30,
+        "fat": 22,
+        "carbs": 75
+      }
+    },
+    {
+      "id": "grilled_salmon_veggies",
+      "name": "Grilled Salmon + Roasted Vegetables",
+      "meal_types": [
+        "dinner"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 9.0,
+      "ingredients": [
+        "salmon",
+        "broccoli",
+        "bell_pepper",
+        "zucchini",
+        "olive_oil",
+        "lemon",
+        "garlic"
+      ],
+      "nutrition": {
+        "calories": 580,
+        "protein": 42,
+        "fat": 28,
+        "carbs": 22
+      }
+    },
+    {
+      "id": "chicken_alfredo",
+      "name": "Chicken Alfredo Pasta",
+      "meal_types": [
+        "dinner"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 6.5,
+      "ingredients": [
+        "chicken_breast",
+        "fettuccine",
+        "heavy_cream",
+        "butter",
+        "parmesan",
+        "garlic"
+      ],
+      "nutrition": {
+        "calories": 680,
+        "protein": 38,
+        "fat": 32,
+        "carbs": 62
+      }
+    },
+    {
+      "id": "burger_salad",
+      "name": "Homemade Burger + Side Salad",
+      "meal_types": [
+        "dinner"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 20,
+      "servings": 1,
+      "cost_usd": 7.0,
+      "ingredients": [
+        "ground_beef",
+        "burger_bun",
+        "lettuce",
+        "tomato",
+        "onion",
+        "cheese",
+        "mixed_greens"
+      ],
+      "nutrition": {
+        "calories": 650,
+        "protein": 35,
+        "fat": 30,
+        "carbs": 58
+      }
+    },
+    {
+      "id": "baked_chicken_potato",
+      "name": "Baked Chicken Thigh + Mashed Potato",
+      "meal_types": [
+        "dinner"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 5.5,
+      "ingredients": [
+        "chicken_thigh",
+        "potato",
+        "butter",
+        "milk",
+        "garlic",
+        "rosemary",
+        "olive_oil"
+      ],
+      "nutrition": {
+        "calories": 620,
+        "protein": 40,
+        "fat": 26,
+        "carbs": 55
+      }
+    },
+    {
+      "id": "beef_stew_bread",
+      "name": "Beef Stew + Bread",
+      "meal_types": [
+        "dinner"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 25,
+      "servings": 1,
+      "cost_usd": 7.5,
+      "ingredients": [
+        "beef_chuck",
+        "potato",
+        "carrot",
+        "onion",
+        "tomato_sauce",
+        "bread",
+        "olive_oil"
+      ],
+      "nutrition": {
+        "calories": 580,
+        "protein": 36,
+        "fat": 18,
+        "carbs": 65
+      }
+    },
+    {
+      "id": "peanut_butter_toast",
+      "name": "Peanut Butter Toast",
+      "meal_types": [
+        "snack"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 3,
+      "cost_usd": 1.5,
+      "ingredients": [
+        "bread",
+        "peanut_butter"
+      ],
+      "nutrition": {
+        "calories": 320,
+        "protein": 12,
+        "fat": 16,
+        "carbs": 36
+      }
+    },
+    {
+      "id": "protein_bar",
+      "name": "Protein Bar",
+      "meal_types": [
+        "snack"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 0,
+      "cost_usd": 2.5,
+      "ingredients": [
+        "protein_bar"
+      ],
+      "nutrition": {
+        "calories": 220,
+        "protein": 20,
+        "fat": 7,
+        "carbs": 22
+      }
+    },
+    {
+      "id": "trail_mix",
+      "name": "Trail Mix (nuts + dried fruit)",
+      "meal_types": [
+        "snack"
+      ],
+      "cuisine": "western",
+      "cook_time_min": 0,
+      "cost_usd": 2.0,
+      "ingredients": [
+        "nuts",
+        "dried_fruit"
+      ],
+      "nutrition": {
+        "calories": 300,
+        "protein": 8,
+        "fat": 18,
+        "carbs": 32
       }
     }
   ]

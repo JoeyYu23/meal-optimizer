@@ -1,6 +1,9 @@
 """Format meal plan output and generate shopping list."""
 
+import json
 from collections import Counter
+from datetime import date, timedelta
+from pathlib import Path
 from rich.console import Console
 from rich.table import Table
 from rich.panel import Panel
@@ -133,3 +136,45 @@ def print_plan(meal_plan: MealPlan) -> None:
         shop_table.add_row(cn_name, str(count), qty)
 
     console.print(shop_table)
+
+
+def export_json(meal_plan: MealPlan, path: str) -> None:
+    """Export meal plan as JSON for vitality dashboard consumption."""
+    today = date.today()
+    # Find the most recent Sunday (start of week)
+    week_start = today - timedelta(days=(today.weekday() + 1) % 7)
+
+    data = {
+        "generated": today.isoformat(),
+        "source": "meal-optimizer",
+        "week_start": week_start.isoformat(),
+        "days": [],
+    }
+
+    for d in DAYS:
+        meals = {}
+        for m in MEALS:
+            recipe = meal_plan.plan.get((d, m))
+            if recipe:
+                meals[m] = {
+                    "name": recipe.name,
+                    "calories": round(recipe.calories),
+                    "protein": round(recipe.protein),
+                }
+        nut = meal_plan.daily_nutrition[d]
+        data["days"].append({
+            "day": d,
+            "day_name": DAY_NAMES[d],
+            "meals": meals,
+            "totals": {
+                "calories": round(nut["calories"]),
+                "protein": round(nut["protein"]),
+                "fat": round(nut["fat"]),
+                "carbs": round(nut["carbs"]),
+                "cost": round(nut["cost"], 2),
+            },
+        })
+
+    out = Path(path)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")

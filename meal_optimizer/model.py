@@ -2,8 +2,8 @@
 Meal plan optimizer using Integer Linear Programming (PuLP).
 
 Targets (muscle gain, 1 person, 4-meal Chinese home cooking):
-  - Calories:  2000 kcal/day  (±300, i.e. 1700–2300)
-  - Protein:   ≥90 g/day per day (weekly avg ~120 g)
+  - Calories:  2200 kcal/day  (±300, i.e. 1900–2500)
+  - Protein:   ≥120 g/day
   - Fat:       ≥35 g, ≤100 g/day
   - Carbs:     ≥180 g/day
   - Cook time: ≤25 min per meal slot
@@ -26,9 +26,9 @@ DAYS = list(range(7))
 MEALS = ["breakfast", "snack", "lunch", "dinner"]
 
 # Nutritional targets per day (realistic 4-meal Chinese home cooking)
-TARGET_CALORIES = 2000
+TARGET_CALORIES = 2200
 CALORIES_SLACK = 300
-MIN_PROTEIN = 90
+MIN_PROTEIN = 120
 MAX_FAT = 100
 MIN_FAT = 35
 MIN_CARBS = 180
